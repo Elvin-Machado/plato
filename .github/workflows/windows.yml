@@ -42,3 +42,4 @@ jobs:
       - run: gh release create "desktop-$GITHUB_RUN_NUMBER" Plato-Setup.exe --target "$GITHUB_SHA" --title "Windows preview $GITHUB_RUN_NUMBER" --notes "Unsigned Windows preview. Local demo exams only. No website account or score sync."
         env:
           GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
