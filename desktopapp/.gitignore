@@ -1,0 +1,14 @@
+node_modules
+out
+release
+*.log
+src/renderer/public/models/coco-ssd
+src/renderer/public/models/face
+*.tsbuildinfo
+src/renderer/public/models/mediapipe
+
+# Recreated by npm ci
+src/renderer/public/models/dfine
+src/renderer/public/models/ort
+.env*
+!.env.example

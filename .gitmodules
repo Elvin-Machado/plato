@@ -1,0 +1,4 @@
+[submodule "PLATO"]
+	path = PLATO
+	url = https://github.com/oswinmenezes/PLATO.git
+	branch = main
